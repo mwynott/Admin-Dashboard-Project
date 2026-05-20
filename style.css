@@ -62,6 +62,7 @@ h1, h2, h3, h4, h5, h6 {
 .wrapper {
   display: grid;
   grid-template-columns: 225px 4fr;
+  grid-template-rows: 125px 1fr;
   height: 100vh;
 }
 
@@ -161,7 +162,7 @@ ul {
   list-style-type: none;
 }
 
-li a {
+li  {
   display:flex;
   align-items: center;
   font-size: 1.2rem;
@@ -203,6 +204,9 @@ li a {
   background-color: rgb(241, 241, 241);
 }
 
+.user-profile {
+  display: flex;
+}
 .notifications {
   display: grid;
   grid-template-columns: 2rem 5rem 10rem;
@@ -217,4 +221,19 @@ li a {
   grid-column: 3 /4;;
   align-content: space-around;
   gap: .5rem;
+}
+
+/*Style for user/sidebar images*/
+
+.user-img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sidebar-img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
 }
