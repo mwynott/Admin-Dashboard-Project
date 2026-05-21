@@ -117,7 +117,7 @@ h1, h2, h3, h4, h5, h6 {
   background-color: rgb(255, 255, 255);
   width: 20rem;
   height: 11rem;
-  border-radius: .2rem;
+  border-radius: .8rem;
   box-shadow: -.5em 0 0 0 hsl(199, 100%, 50%);
   padding: 1rem;
   display: grid;
@@ -162,15 +162,6 @@ h1, h2, h3, h4, h5, h6 {
   grid-template-rows: auto auto;
   align-content: space-between;
   gap: 1rem;
-}
-
-.announcements {
-  display: grid;
-  gap: 0.5rem;
-}
-
-.announcements > p {
-  margin: 0;
 }
 
 .trending {
@@ -234,12 +225,13 @@ li  {
 
 .header {
   display: grid;
+  position: sticky;
+  top: 0;
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr;
   grid-column: 2 / 3;
   background-color: rgb(255, 255, 255);
   box-shadow: 0px 6px 6px -6px black;
-  position: relative;
   z-index: 1;
 }
 
@@ -263,6 +255,8 @@ li  {
 
 .user-profile {
   display: flex;
+  padding-left: 2rem;
+  font-weight: bold;
 }
 
 .notifications {
@@ -297,6 +291,28 @@ li  {
   background-color: hsl(199, 100%, 50%);
   color: white;
   font-weight: bold;
+}
+
+.announcements {
+  font-size: .75rem;
+  background-color: white;
+  width: 15rem;
+  height: 15rem;
+  border-radius: 1rem;
+}
+
+.site-maintenance, .community, .privacy-update {
+  margin: 0 0 1em 1em;
+  max-width: 12rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3; 
+  overflow: hidden;
+}
+
+hr {
+  width: 75%;
+  margin: 10px auto;
 }
 
 /*Style for user/sidebar images*/
